@@ -14,6 +14,12 @@ artifacts:
   authentication/sipi-authentication.yml:
     method: derived
     evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   conformance/sipi-conformance.yml:
     method: derived
     evidence: declared in the artifact
@@ -26,6 +32,9 @@ artifacts:
   heartbeat/2026-11-06.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
   hosts/sipi-hosts.yml:
     method: derived
     evidence: declared in the artifact
@@ -36,6 +45,12 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-ld/sipi-context.jsonld:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/sipi-agent-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/sipi-approval-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/sipi-evaluation-response-schema.json:
@@ -59,7 +74,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-10-23T190305.yml:
@@ -78,6 +93,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   llms/sipi-llms-provenance.yml:
@@ -126,6 +144,9 @@ artifacts:
   plans/sipi-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
+  privacy/sipi-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   regulatory/sipi-regulatory-posture.yml:
     method: unknown
     evidence: no authorship recorded
@@ -147,6 +168,9 @@ artifacts:
   skills/sipi-evaluate_spend.md:
     method: unknown
     evidence: no authorship recorded
+  terms/sipi-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
   vendors/sipi-vendors.yml:
     method: unknown
     evidence: no authorship recorded
