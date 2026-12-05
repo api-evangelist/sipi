@@ -8,10 +8,16 @@ artifacts:
   a2a/sipi-agent-card.json:
     method: unknown
     evidence: no authorship recorded
+  agent-payments/sipi-agent-payments.yml:
+    method: unknown
+    evidence: no authorship recorded
   agentic-access/sipi-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
   authentication/sipi-authentication.yml:
+    method: derived
+    evidence: declared in the artifact
+  billing-api/sipi-billing-api.yml:
     method: derived
     evidence: declared in the artifact
   certification/observations-2026-11-11.jsonl:
@@ -29,6 +35,9 @@ artifacts:
   errors/sipi-problem-types.yml:
     method: derived
     evidence: declared in the artifact
+  finops/sipi-finops.yml:
+    method: derived
+    evidence: declared in the artifact
   heartbeat/2026-11-06.yml:
     method: unknown
     evidence: no authorship recorded
@@ -38,6 +47,9 @@ artifacts:
   heartbeat/2026-11-20.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-27.yml:
+    method: unknown
+    evidence: no authorship recorded
   hosts/sipi-hosts.yml:
     method: derived
     evidence: declared in the artifact
@@ -45,8 +57,8 @@ artifacts:
     method: generated
     evidence: carries an API Evangelist house phrase
   integrations/sipi-integration-edges.yml:
-    method: unknown
-    evidence: no authorship recorded
+    method: searched
+    evidence: declared in the artifact
   json-ld/sipi-context.jsonld:
     method: unknown
     evidence: no authorship recorded
@@ -77,7 +89,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-13T214628.yml:
+  kin/checks-2026-11-28T064118.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-10-23T190305.yml:
@@ -104,12 +116,21 @@ artifacts:
   kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-21T055149.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   llms/sipi-llms-provenance.yml:
     method: searched
     evidence: 'derive-llms-provenance.py: harvested'
   llms/sipi-llms.txt:
     method: searched
     evidence: 'derive-llms-provenance.py: harvested'
+  marketplaces/sipi-marketplaces.yml:
+    method: searched
+    evidence: declared in the artifact
   mcp/sipi-mcp.yml:
     method: unknown
     evidence: no authorship recorded
@@ -149,6 +170,9 @@ artifacts:
     evidence: no authorship recorded
   plans/sipi-plans-pricing.yml:
     method: searched
+    evidence: declared in the artifact
+  price-history/sipi-price-history.yml:
+    method: derived
     evidence: declared in the artifact
   privacy/sipi-privacy-policy.yml:
     method: harvested
