@@ -20,6 +20,9 @@ artifacts:
   billing-api/sipi-billing-api.yml:
     method: derived
     evidence: declared in the artifact
+  capabilities/sipi-capability-edges.yml:
+    method: unknown
+    evidence: no authorship recorded
   certification/observations-2026-11-11.jsonl:
     method: unknown
     evidence: no authorship recorded
@@ -48,6 +51,9 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   heartbeat/2026-11-27.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-12-04.yml:
     method: unknown
     evidence: no authorship recorded
   hosts/sipi-hosts.yml:
@@ -89,25 +95,13 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-28T064118.yml:
+  kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-10-23T190305.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-10-23T222754.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-31T095417.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T171331.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T200237.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-06T143934.yml:
@@ -120,6 +114,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   llms/sipi-llms-provenance.yml:
@@ -162,8 +159,29 @@ artifacts:
   openapi/sipi-system-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/sipi-agents-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/sipi-approvals-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/sipi-budget-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/sipi-evaluate-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/sipi-openapi-overlay.yml:
     method: derived
+    evidence: declared in the artifact
+  overlays/sipi-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/sipi-rules-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/sipi-system-api-phrasing-overlay.yaml:
+    method: generated
     evidence: declared in the artifact
   packages/sipi-packages.yml:
     method: unknown
